@@ -110,7 +110,8 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 
 ## OUTPUT
-![alt text](<../Screenshot 2026-12-07 081950.png>)
+<img width="1848" height="971" alt="image" src="https://github.com/user-attachments/assets/dab3e63f-b469-4779-a198-ffaabee8ddc0" />
+
 ## RESULT
 
 Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
